@@ -1,0 +1,29 @@
+algoritmo "exercicio4"
+
+var
+   valor1, valor2, soma: real
+   resposta: caractere
+
+inicio
+   resposta <- "S"
+
+   enquanto resposta = "S" ou resposta = "s" faca
+
+      escreval("Digite o primeiro valor: ")
+      leia(valor1)
+
+      escreval("Digite o segundo valor: ")
+      leia(valor2)
+
+      soma <- valor1 + valor2
+
+      escreval("Resultado da soma: ", soma)
+
+      escreval("Novo cálculo (S/N)? ")
+      leia(resposta)
+
+       fimenquanto
+
+      fimalgoritmo
+
+     
